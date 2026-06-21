@@ -1,1 +1,2 @@
 James MacCormick
+maccormj@oregonstate.edu
